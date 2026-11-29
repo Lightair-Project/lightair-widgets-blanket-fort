@@ -1,0 +1,102 @@
+{
+ "focusMin": {
+  "type": "number",
+  "label": "Focus (minutes)",
+  "value": 25,
+  "min": 5,
+  "max": 90,
+  "group": "Pomodoro"
+ },
+ "breakMin": {
+  "type": "number",
+  "label": "Tea break (minutes)",
+  "value": 5,
+  "min": 1,
+  "max": 30,
+  "group": "Pomodoro"
+ },
+ "longBreakMin": {
+  "type": "number",
+  "label": "Long break after the last round (minutes)",
+  "value": 15,
+  "min": 1,
+  "max": 60,
+  "group": "Pomodoro"
+ },
+ "rounds": {
+  "type": "number",
+  "label": "Rounds",
+  "value": 4,
+  "min": 1,
+  "max": 8,
+  "group": "Pomodoro"
+ },
+ "start": {
+  "type": "button",
+  "label": "Start",
+  "group": "Pomodoro"
+ },
+ "pause": {
+  "type": "button",
+  "label": "Pause",
+  "group": "Pomodoro"
+ },
+ "skip": {
+  "type": "button",
+  "label": "Skip to the next part",
+  "group": "Pomodoro"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "group": "Pomodoro"
+ },
+ "season": {
+  "type": "dropdown",
+  "label": "Season",
+  "value": "autumn",
+  "options": {
+   "autumn": "Autumn",
+   "winter": "Winter",
+   "spring": "Spring",
+   "summer": "Summer"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (the season's own unless changed)",
+  "value": "#A8472D",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Paper opacity",
+  "value": 96,
+  "min": 50,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "ambience": {
+  "type": "checkbox",
+  "label": "Ambience (steam, leaves, the record turning)",
+  "value": true,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

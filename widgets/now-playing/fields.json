@@ -1,0 +1,68 @@
+{
+ "showAlbum": {
+  "type": "checkbox",
+  "label": "Album name",
+  "value": true,
+  "group": "Now playing"
+ },
+ "hideWhenStopped": {
+  "type": "checkbox",
+  "label": "Hide when nothing plays",
+  "value": true,
+  "group": "Now playing"
+ },
+ "idle": {
+  "type": "text",
+  "label": "When nothing plays",
+  "value": "the room is quiet",
+  "group": "Now playing"
+ },
+ "season": {
+  "type": "dropdown",
+  "label": "Season",
+  "value": "autumn",
+  "options": {
+   "autumn": "Autumn",
+   "winter": "Winter",
+   "spring": "Spring",
+   "summer": "Summer"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent (the season's own unless changed)",
+  "value": "#A8472D",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Paper opacity",
+  "value": 96,
+  "min": 50,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "ambience": {
+  "type": "checkbox",
+  "label": "Ambience (steam, leaves, the record turning)",
+  "value": true,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

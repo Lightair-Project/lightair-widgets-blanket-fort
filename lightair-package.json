@@ -1,0 +1,57 @@
+{
+ "id": "io.github.lightair-project.blanket-fort",
+ "name": "Blanket Fort",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "A cozy set for chill streams: alerts that settle in like notes on a table, handwritten-style chat, recent events, a goal, a countdown, a ticker, socials, today's tea and mood, a pomodoro timer and now playing, in warm paper and wool with four seasons of colour.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/goal"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/countdown"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/ticker"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/socials"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/tea"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/pomodoro"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/now-playing"
+  }
+ ]
+}
